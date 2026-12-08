@@ -285,8 +285,31 @@
 
 ## 5. Приложения
 
-Приложение А. Структурная схема платформы.
+### 5.1 Структурные диаграммы интерфейса (SysML v2)
+
+**Структурная схема платформы**
 
 ![Структурная схема платформы TutorPlatform (SysML v2)](tutor-platform/images/requirements-diagram.png)
 
-*Рисунок 2 – Структурная компонентная схема платформы TutorPlatform (SysML v2)*
+### 5.2 Ссылки на артефакты
+
+- Репозиторий: [https://github.com/viosolo/SDLC](https://github.com/krllsv/SDLC)
+- Структурные диаграммы SysML v2: `srs/tutor-platform/images/`
+- ADR (архитектурные решения): `adr/`
+- SDD (описание архитектуры): `sdd/`
+- Глоссарий проекта: `uml/glossary.md`
+- Спецификации прецедентов (потоки событий): `uml/specifications.md`
+
+**Модели динамического поведения (UML):**
+- Диаграмма вариантов использования: [Use-case.png](../uml/diagrams/Use-case.png)
+- Диаграмма активности: [Activity.png](../uml/diagrams/Activity.png)
+- Диаграмма состояний: [State.png](../uml/diagrams/State.png)
+- Диаграмма последовательности: [Sequence.png](../uml/diagrams/Sequence.png)
+
+**Архитектурные и структурные модели (UML):**
+- Диаграмма классов: [Class.png](../uml/diagrams/Class-diagram.png)
+- Диаграмма компонентов: [Component.png](../uml/diagrams/Component-diagram.png)
+- Диаграмма развертывания: [Deployment.png](../uml/diagrams/Deployment-diagram.png)
+
+
+
