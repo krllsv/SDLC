@@ -293,7 +293,7 @@
 
 ### 5.2 Ссылки на артефакты
 
-- Репозиторий: [https://github.com/viosolo/SDLC](https://github.com/krllsv/SDLC)
+- Репозиторий: [https://github.com/krllsv/SDLC](https://github.com/krllsv/SDLC)
 - Структурные диаграммы SysML v2: `srs/tutor-platform/images/`
 - ADR (архитектурные решения): `adr/`
 - SDD (описание архитектуры): `sdd/`
